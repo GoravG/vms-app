@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
 import 'login_page.dart';
-import 'qr_scanner_page.dart';
+import 'home_page.dart';
 
 class AuthWrapper extends StatelessWidget {
   const AuthWrapper({super.key});
@@ -19,7 +19,7 @@ class AuthWrapper extends StatelessWidget {
 
         final isAuthenticated = snapshot.data ?? false;
         if (isAuthenticated) {
-          return const QRScannerPage();
+          return const HomePage();
         } else {
           return const LoginPage();
         }

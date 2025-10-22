@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
+import 'package:vms_app/pages/signup_page.dart';
 import 'dart:convert';
 import '../config/app_config.dart';
 import '../services/auth_service.dart';
@@ -229,6 +230,15 @@ class _LoginPageState extends State<LoginPage> {
                                     fontWeight: FontWeight.bold,
                                   ),
                                 ),
+                        ),
+                      ),
+                      SizedBox(height: 32),
+                      TextButton(
+                        child: Text("Sign Up"),
+                        onPressed: () => Navigator.of(context).pushReplacement(
+                          MaterialPageRoute(
+                            builder: (context) => const SignupPage(),
+                          ),
                         ),
                       ),
                     ],
